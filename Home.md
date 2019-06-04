@@ -26,7 +26,7 @@ This plugin lets you..
       Help and FAQs
     </a>
     <span> | </span>
-    <a href="https://github.com/pratikjshah/symbol-browser/wiki/Cheat-sheet-for-Stickers">
+    <a href="https://github.com/pratikjshah/symbol-browser/wiki/Getting-started-with-Symbols-Browser#steps-to-get-started">
       Cheatsheet for Stickers
     </a>
   </h3>
