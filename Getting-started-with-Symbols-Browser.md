@@ -57,25 +57,36 @@ To do that append your layer with teh section ID. Section IDs look like `@Sectio
 
 ## Syntax of text-layer metadata
 
-The basic format for sticker metadata is:
+Sample metadata:
+```yaml
+#Sample code for a Parent section
 
-<pre><code>!StickerSection @<b>&lt;Section ID&gt;</b>
-Properies describing this section like "title, description, etc."
+!StickerSection @Section
+title: Parent Section
+description: 'Note that this description supports basic HTML tags:<br/><b>This is Bold</b>'
+links:
+- title: Dummy Link
+  url: http://pratikshah.website
+```
+```yaml
+#Sample code for a Sub section
 
-!StickerSection @<b>&lt;Section ID&gt;</b>.<b>&lt;Sub Section ID&gt;</b>
-Properies describing this section like "title, description, etc."
-...
-</code></pre>
+!StickerSection @Section.SubSection
+title: Sub Section
+description: 'Provides description for the Sub-section'
+backgroundEach: '#fafafa'
+layout: 'row'
+```
 
-Here are the currently supported sticker section properties (keys):
+Below are the currently supported section properties (keys):
 
 | Property | Type | | Description |
 |:-------- |:---- |--|:----------- |
-| `sectionId` | string | required | Section IDs look like `@Section1` or `@Section1.SubSection`. <br/>  Note that section IDs can only have letters and numbers, so avoid any special characters like semicolons, spaces, ampersands, etc. |
-| `title` | string | optional | The title of the section. |
-| `description` | string | optional | A longer description of the section. Only works for root-level sections (i.e. works for `@Section` but not for `@Section.SubSection`). |
-| `background` | string | optional | A CSS color like `#fff`. If present, gives the entire section some extra padding, a border, and the given background color. Only works for sub-sections (e.g. `@Section.SubSection`). |
-| `backgroundEach` | string | optional | Like `background`, but sets a background and pads stickers individually. |
-| `hideNames` | boolean | optional | Default false. If true, hides sticker names for stickers directly in this section. |
-| `links` | array | optional | An array of links to show below the section description, where each link is an object with a `title` and `url`. Only works for root sections (e.g. `@Section`). |
-| `layout` | string | optional | An optional layout type for this section. Available options are `flow` for root sections and `row` for sub-sections. |
+| `title` | string | optional | The title of the section. <br/> *If not provided uses `sectionId` as a title.* |
+| `sectionId` | string | required | Section IDs look like `@Section1` or `@Section1.SubSection`. Note that section IDs can only have letters and numbers, so avoid any special characters like semicolons, spaces, ampersands, etc. |
+| `description` | string | optional | A longer description of the section and/or sub-section. |
+| `background` | string | optional | Allows you to add background color to entire **sub-section**. Takes hex code color values like `#ffffff`. |
+| `backgroundEach` | string | optional | Like `background`, but sets a background color to **each Symbol / Sticker**. |
+| `hideNames` | boolean | optional | Default `false`. If `true`, hides symbol/sticker names and will show only image preview. |
+| `links` | array | optional | An array of links to show below the section description, where each link is an object with a `title` and `url`. <br/><br/>*Only works for Parent sections (e.g. `@Section`).* |
+| `layout` | string | optional | An optional layout type for **sub-sections**. <br/> Allowed values are `flow` and `row`. <br/><br/> Default layout value for sub-section is `flow` which arranges symbols in a column/vertically stacked fashion. |
