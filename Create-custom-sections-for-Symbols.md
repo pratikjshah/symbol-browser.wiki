@@ -23,7 +23,7 @@ Below is code to define Parent section
 title: Parent Section
 description: 'A description'
 ```
-*Refer [Metadata table](link) for allowed values.*
+*Refer [Metadata table](https://github.com/pratikjshah/symbol-browser/wiki/Create-custom-sections-for-Symbols#syntax-of-text-layer-metadata) for allowed values.*
 
 ### 2. Define Sub-section
 
@@ -33,7 +33,7 @@ Below is code to define sub section under "**Section**" parent ssection
 title: Sub Section Title
 description: 'A description'
 ```
-*Refer [Metadata table](link) for allowed values.*
+*Refer [Metadata table](https://github.com/pratikjshah/symbol-browser/wiki/Create-custom-sections-for-Symbols#syntax-of-text-layer-metadata) for allowed values.*
 
 ### 3. Tag Symbols to custom Section
 To add any Symbol to custom section, we need to append Symbol name with the sub-section ID. Sub-section ID from above example would be `@Section.SubSection`. 
