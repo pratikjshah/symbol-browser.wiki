@@ -1,8 +1,10 @@
 
 ## Roadmap & Feature Ideas
 
+* [ ] Add design documentation from Sketch Library
 * [ ] Show search history
-* [ ] Option to quickly move to next Library or within the Library
+* [X] Option to quickly move to next Library
+* [ ] Ability to jump between Library sections
 > Have an amazing suggestion or an idea, please [share it here](https://github.com/pratikjshah/symbol-browser/issues?q=is%3Aissue+is%3Aopen+label%3A%22help+wanted%22)
 <br/>
 
