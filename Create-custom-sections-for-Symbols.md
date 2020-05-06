@@ -18,7 +18,7 @@ The below image shows core sections and how they appear in the "Symbol Browser".
 You can check out the [Example Sketch library](https://www.sketch.com/s/f577ec9e-127a-4c5a-bd26-22ba9ddb64f5) to see possible ways to create sections or follow the instructions below:
 
 ### 1. Define Parent section
-Below is code to define Parent section
+Below is the code to define Parent section
 ```yaml
 !StickerSection @Section
 title: Parent Section
@@ -28,7 +28,7 @@ description: 'A description'
 
 ### 2. Define Sub-section
 
-Below is code to define sub section under "**Section**" parent ssection
+Below is the code to define sub section under "**Section**" parent ssection
 ```yaml
 !StickerSection @Section.SubSection
 title: Sub Section Title
